@@ -1,12 +1,9 @@
-// Q.3. Store name, age, and city in variables.
-const name = "Vaibhav";
-let age = 19;
-let city = "Bhopal";
+// Q.4. Perform addition, subtraction, multiplication, and division of two numbers.
+const a=10;
+const b=20;
 
-console.log(name);
-console.log(age);
-console.log(city);
-
-
-
+console.log(`Addition : ${a+b}`);
+console.log(`Subtraction : ${a-b}`);
+console.log(`Multiplication : ${a*b}`);
+console.log(`Division : ${a/b}`);
 
